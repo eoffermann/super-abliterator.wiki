@@ -158,7 +158,6 @@ Traceback (most recent call last):
 
 **Additional Context:**
 I have verified that my GPU has sufficient memory for other tasks. Reducing the batch size did not completely resolve the issue.
-```
 
 ---
 
