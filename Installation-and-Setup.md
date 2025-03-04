@@ -1,5 +1,3 @@
-# Installation and Setup
-
 This page provides step-by-step instructions for installing and configuring the SuperAbliterator toolkit on your local machine. Follow these guidelines to get started with caching activations, generating text, and exploring model modifications.
 
 ## Prerequisites
