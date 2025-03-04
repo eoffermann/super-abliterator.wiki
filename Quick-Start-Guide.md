@@ -1,5 +1,3 @@
-# Quick Start Guide
-
 This guide will walk you through the essential steps to start using SuperAbliterator for caching activations, generating text, and modifying model behavior. If you haven't installed the toolkit yet, visit [Installation and Setup](Installation-and-Setup) first.
 
 ---
