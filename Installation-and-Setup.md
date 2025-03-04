@@ -1,6 +1,3 @@
-Below is the content for the **Installation and Setup** page:
-
-```markdown
 # Installation and Setup
 
 This page provides step-by-step instructions for installing and configuring the Abliterator toolkit on your local machine. Follow these guidelines to get started with caching activations, generating text, and exploring model modifications.
@@ -73,4 +70,3 @@ Once you have the toolkit installed and tested, check out the [Quick Start Guide
 ---
 
 If you encounter any issues, refer to the [Troubleshooting](Troubleshooting) page or visit our [Support Forum](Support-Forum) for assistance.
-```
